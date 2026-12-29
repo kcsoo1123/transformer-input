@@ -1,0 +1,10 @@
+# downloaded by notebook 2 (346 MB, too large for GitHub)
+vit_b16.pth
+
+# written by the notebooks
+figure12.pdf
+figure15.pdf
+
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
